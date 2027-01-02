@@ -1,0 +1,5 @@
+# Local repo (ISO / installed local copy)
+repository=/usr/share/camel/repo
+
+# Camel GitHub repo
+repository=https://raw.githubusercontent.com/r3alw1nt3r/camel-repo/main
