@@ -1,0 +1,17 @@
+# Real tarball sizes in bytes (HEAD content-length, zeta-constructs) fetched 2026-12-31.
+zeta 120640
+fastfetch 1420611
+chronos 11555
+iniswap 14007
+limine 1888602
+openrc 1429866
+runit 752547
+dinit 256512
+systemd 14148943
+dell-thrower 1466164
+curl 1623387
+git 62732145
+zstrappa 7004
+foundation 19632
+thesh 380124
+pfetch 1588700

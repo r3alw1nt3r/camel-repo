@@ -1,0 +1,48 @@
+# Build artifacts
+target/
+*.o
+*.so
+*.dylib
+*.dll
+*.exe
+
+# Cargo
+
+# IDE/Editor
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+
+*.md~
+
+# Local development
+.env
+.env.local
+*.log
+
+# Assets (large files - use Git LFS if needed)
+# assets/audio/music/
+# assets/backgrounds/
+
+# Save data (local only)
+save.json
+settings.json
+
+# Cache
+.cache/
+# release archive (do not commit)
+dell-thrower-1.0.tar.gz
+
+dell-thrower-claude-design-pack.zip
+
+# local only, never push
+docs/
+someplannedassets/
+use\ this\ for\ menu.m4a
